@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { readFileSync } from 'node:fs';
+import { readFileSync, rmSync, symlinkSync } from 'node:fs';
+import { dirname, join } from 'node:path';
 import { Client } from '@modelcontextprotocol/sdk/client/index.js';
 import { InMemoryTransport } from '@modelcontextprotocol/sdk/inMemory.js';
 import { createBridge, localResources, DEFAULT_MCP_URL, SIGNUP_URL } from '../server.js';
@@ -175,4 +176,18 @@ test('command line exposes version and help without opening a connection', () =>
   assert.match(help, /MCPIZE_API_KEY/);
   assert.ok(help.includes(DEFAULT_MCP_URL));
   assert.ok(help.includes(SIGNUP_URL));
+});
+
+test('npm bin symlink invocation exposes version and help', () => {
+  const script = new URL('../server.js', import.meta.url).pathname;
+  const link = join(dirname(script), `.job-search-bin-${process.pid}`);
+  try {
+    symlinkSync(script, link);
+    assert.equal(execFileSync(link, ['--version'], { encoding: 'utf8' }).trim(), pkg.version);
+    const help = execFileSync(link, ['--help'], { encoding: 'utf8' });
+    assert.match(help, /MCPIZE_API_KEY/);
+    assert.ok(help.includes(DEFAULT_MCP_URL));
+  } finally {
+    rmSync(link, { force: true });
+  }
 });
