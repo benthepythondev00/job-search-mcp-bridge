@@ -1,0 +1,92 @@
+{
+  "captured_at": "2026-12-21",
+  "upstream": "https://job-search-remote-german-jobs.mcpize.run",
+  "tool": "search_all_jobs",
+  "arguments": {
+    "query": "Software",
+    "eligible_from": [
+      "Germany"
+    ],
+    "german_locations": [
+      "Berlin"
+    ],
+    "limit": 2
+  },
+  "result": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"jobs\":[{\"source_group\":\"remote\",\"job_id\":\"55a41cbb682de543161d8bcb\",\"title\":\"Working Student - Finance & Operations (m/w/d, remote in DACH)\",\"company\":\"Weflow\",\"location\":\"Berlin\",\"platform\":\"arbeitnow\",\"sources\":[\"{'platform': 'arbeitnow', 'url': 'https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603'}\"],\"remote_scope\":\"restricted\",\"eligible_locations\":[\"Germany\"],\"eligibility_evidence\":\"Remote in Germany · Working student · 15-20 hours/week · Start\",\"work_arrangement\":\"remote\",\"visa_sponsorship\":null,\"visa_sponsorship_evidence\":null,\"salary\":null,\"salary_usd_yearly_min\":null,\"salary_usd_yearly_max\":null,\"job_type\":\"Working Student (Werkstudent)\",\"seniority\":\"unspecified\",\"posted_date\":\"1797845521\",\"url\":\"https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603\",\"application_url\":null,\"url_valid\":true,\"apply_url_status\":\"canonical\"},{\"source_group\":\"german\",\"reference\":\"10001-1004156941-S\",\"title\":\"Software Development Engineer\",\"occupation\":\"Informatiker/in\",\"employer\":\"Amazon Web Services Developmen t Center Germany GmbH\",\"city\":\"Berlin\",\"postal_code\":\"10243\",\"region\":\"BERLIN\",\"country\":\"DEUTSCHLAND\",\"home_office_possible\":null,\"home_office_type\":null,\"full_time\":true,\"offer_type\":\"ARBEIT\",\"published_at\":\"2026-12-14\",\"entry_date\":\"2026-12-18\",\"compensation\":\"KEINE_ANGABEN\",\"contact_emails\":[],\"contact_phones\":[],\"details_available\":false,\"url\":\"https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004156941-S\",\"application_url\":null,\"url_valid\":true,\"apply_url_status\":\"canonical\"}],\"count\":2,\"remote_count\":1,\"german_count\":1,\"limit\":2,\"dropped_invalid_urls\":0,\"sources_succeeded\":[\"remote_boards\",\"arbeitsagentur\"],\"sources_failed\":[]}"
+      }
+    ],
+    "structuredContent": {
+      "jobs": [
+        {
+          "source_group": "remote",
+          "job_id": "55a41cbb682de543161d8bcb",
+          "title": "Working Student - Finance & Operations (m/w/d, remote in DACH)",
+          "company": "Weflow",
+          "location": "Berlin",
+          "platform": "arbeitnow",
+          "sources": [
+            "{'platform': 'arbeitnow', 'url': 'https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603'}"
+          ],
+          "remote_scope": "restricted",
+          "eligible_locations": [
+            "Germany"
+          ],
+          "eligibility_evidence": "Remote in Germany · Working student · 15-20 hours/week · Start",
+          "work_arrangement": "remote",
+          "visa_sponsorship": null,
+          "visa_sponsorship_evidence": null,
+          "salary": null,
+          "salary_usd_yearly_min": null,
+          "salary_usd_yearly_max": null,
+          "job_type": "Working Student (Werkstudent)",
+          "seniority": "unspecified",
+          "posted_date": "1797845521",
+          "url": "https://www.arbeitnow.com/jobs/companies/weflow/working-student-finance-operations-remote-in-dach-berlin-351603",
+          "application_url": null,
+          "url_valid": true,
+          "apply_url_status": "canonical"
+        },
+        {
+          "source_group": "german",
+          "reference": "10001-1004156941-S",
+          "title": "Software Development Engineer",
+          "occupation": "Informatiker/in",
+          "employer": "Amazon Web Services Developmen t Center Germany GmbH",
+          "city": "Berlin",
+          "postal_code": "10243",
+          "region": "BERLIN",
+          "country": "DEUTSCHLAND",
+          "home_office_possible": null,
+          "home_office_type": null,
+          "full_time": true,
+          "offer_type": "ARBEIT",
+          "published_at": "2026-12-14",
+          "entry_date": "2026-12-18",
+          "compensation": "KEINE_ANGABEN",
+          "contact_emails": [],
+          "contact_phones": [],
+          "details_available": false,
+          "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1004156941-S",
+          "application_url": null,
+          "url_valid": true,
+          "apply_url_status": "canonical"
+        }
+      ],
+      "count": 2,
+      "remote_count": 1,
+      "german_count": 1,
+      "limit": 2,
+      "dropped_invalid_urls": 0,
+      "sources_succeeded": [
+        "remote_boards",
+        "arbeitsagentur"
+      ],
+      "sources_failed": []
+    },
+    "isError": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "job-search": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:benthepythondev00/job-search-mcp-bridge#v1.0.1"
+      ],
+      "env": {
+        "MCPIZE_API_KEY": "YOUR_MCPIZE_API_KEY"
+      }
+    }
+  }
+}

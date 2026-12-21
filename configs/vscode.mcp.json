@@ -1,0 +1,23 @@
+{
+  "inputs": [
+    {
+      "type": "promptString",
+      "id": "mcpize-api-key",
+      "description": "MCPize API key for Job Search MCP",
+      "password": true
+    }
+  ],
+  "servers": {
+    "job-search": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:benthepythondev00/job-search-mcp-bridge#v1.0.1"
+      ],
+      "env": {
+        "MCPIZE_API_KEY": "${input:mcpize-api-key}"
+      }
+    }
+  }
+}

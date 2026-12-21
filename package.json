@@ -1,0 +1,61 @@
+{
+  "name": "job-search-mcp-bridge",
+  "version": "1.0.1",
+  "description": "STDIO bridge for Job Search MCP: remote jobs from 7 boards and Germany's Arbeitsagentur through the hosted Streamable HTTP endpoint.",
+  "mcpName": "io.github.benthepythondev00/job-search-remote-german-jobs",
+  "license": "MIT",
+  "author": {
+    "name": "benthepythondev00",
+    "email": "benthepythondev0@gmail.com",
+    "url": "https://listingrail.com/"
+  },
+  "homepage": "https://mcpize.com/mcp/job-search-remote-german-jobs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benthepythondev00/job-search-mcp-bridge.git"
+  },
+  "bugs": {
+    "url": "https://github.com/benthepythondev00/job-search-mcp-bridge/issues"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "job-search",
+    "remote-jobs",
+    "german-jobs",
+    "arbeitsagentur",
+    "stdio"
+  ],
+  "bin": {
+    "job-search-mcp-bridge": "server.js"
+  },
+  "files": [
+    "server.js",
+    "server.json",
+    "glama.json",
+    "configs",
+    "docs",
+    "schema",
+    "examples",
+    "scripts",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "check": "node --check server.js",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.31.0"
+  }
+}

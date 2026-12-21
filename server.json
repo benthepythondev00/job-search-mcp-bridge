@@ -1,0 +1,123 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.benthepythondev00/job-search-remote-german-jobs",
+  "title": "Job Search MCP: Remote Jobs (7 Boards) & German Jobs (Arbeitsagentur)",
+  "description": "Remote jobs (7 boards) and German Arbeitsagentur jobs in Claude/Cursor. Free 50/mo, npx bridge.",
+  "repository": {
+    "url": "https://github.com/benthepythondev00/job-search-mcp-bridge",
+    "source": "github"
+  },
+  "websiteUrl": "https://mcpize.com/mcp/job-search-remote-german-jobs",
+  "version": "1.0.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "job-search-mcp-bridge",
+      "version": "1.0.1",
+      "runtimeHint": "npx",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "MCPIZE_API_KEY",
+          "description": "MCPize API key from https://mcpize.com/mcp/job-search-remote-german-jobs (Free 50 calls/mo, Individual $5/500, Power $9/2,000).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://job-search-remote-german-jobs.mcpize.run/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "MCPize API key from https://mcpize.com/mcp/job-search-remote-german-jobs, sent as 'Bearer <key>'. Four read-only tools: search_remote_jobs, search_german_jobs, get_german_job_details, search_all_jobs. Plans: Free 50 calls/mo ($0, no card), Individual $5/mo (500 calls), Power $9/mo (2,000 calls). One tool call = one call, default 15 jobs, max 30.",
+          "placeholder": "Bearer <key>",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "_meta": {
+    "io.modelcontextprotocol.registry/publisher-provided": {
+      "auth": {
+        "type": "bearer",
+        "header": "Authorization",
+        "format": "Bearer <key>",
+        "signupUrl": "https://mcpize.com/mcp/job-search-remote-german-jobs"
+      },
+      "tools": [
+        {
+          "name": "search_remote_jobs",
+          "description": "Search remote jobs across 7 boards with country-checked remote eligibility (1 call, max 30 jobs, default 15).",
+          "annotations": {
+            "readOnlyHint": true,
+            "destructiveHint": false,
+            "idempotentHint": true,
+            "openWorldHint": true
+          }
+        },
+        {
+          "name": "search_german_jobs",
+          "description": "Search Germany's federal Arbeitsagentur Jobsuche board (1 call, max 30 jobs, default 15).",
+          "annotations": {
+            "readOnlyHint": true,
+            "destructiveHint": false,
+            "idempotentHint": true,
+            "openWorldHint": true
+          }
+        },
+        {
+          "name": "get_german_job_details",
+          "description": "Fetch full details for one German Arbeitsagentur job reference with graceful 404 fallback (1 call).",
+          "annotations": {
+            "readOnlyHint": true,
+            "destructiveHint": false,
+            "idempotentHint": true,
+            "openWorldHint": true
+          }
+        },
+        {
+          "name": "search_all_jobs",
+          "description": "Search both 7 remote job boards and Germany's Arbeitsagentur in one call with per-source error isolation (1 call, max 30 jobs, default 15).",
+          "annotations": {
+            "readOnlyHint": true,
+            "destructiveHint": false,
+            "idempotentHint": true,
+            "openWorldHint": true
+          }
+        }
+      ],
+      "pricing": {
+        "free": "50 calls/month ($0, no card)",
+        "individual": "$5/month for 500 calls",
+        "power": "$9/month for 2,000 calls",
+        "callUnit": "1 tool call = 1 call, default 15 jobs, max 30 jobs per call"
+      },
+      "resources": [
+        "job-search://docs/tools",
+        "job-search://docs/remote-boards",
+        "job-search://docs/german-jobs",
+        "job-search://docs/plans",
+        "job-search://docs/bridge"
+      ],
+      "bridge": {
+        "npm": "job-search-mcp-bridge",
+        "version": "1.0.1",
+        "command": "npx -y job-search-mcp-bridge@1.0.1",
+        "env": [
+          "MCPIZE_API_KEY"
+        ]
+      },
+      "documentationUrl": "https://mcpize.com/mcp/job-search-remote-german-jobs",
+      "sampleUrl": "https://listingrail.com/tools/remote-german-job-search/",
+      "glamaUrl": "https://glama.ai/mcp/connectors/io.github.benthepythondev00/job-search-remote-german-jobs"
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "captured_at": "2026-12-21",
+  "upstream": "https://job-search-remote-german-jobs.mcpize.run",
+  "transport": "streamable_http",
+  "auth": "Authorization: Bearer <MCPIZE_API_KEY>",
+  "protocolVersion": "2025-03-26",
+  "serverInfo": {
+    "name": "Job Search MCP: Remote Jobs (7 Boards) & German Jobs (Arbeitsagentur)",
+    "version": "2.14.7"
+  },
+  "capabilities": {
+    "experimental": {},
+    "prompts": {
+      "listChanged": true
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": true
+    },
+    "tools": {
+      "listChanged": true
+    },
+    "tasks": {
+      "list": {},
+      "cancel": {},
+      "requests": {
+        "tools": {
+          "call": {}
+        },
+        "prompts": {
+          "get": {}
+        },
+        "resources": {
+          "read": {}
+        }
+      }
+    }
+  },
+  "instructions": "Live job search for individuals inside Claude or Cursor across 7 remote job boards (Arbeitnow, Jobicy, Himalayas, RemoteOK, Remotive, Working Nomads, We Work Remotely) with country-checked remote eligibility (eligibleFrom, remote_scope, eligible_locations, eligibility_evidence, excludeHybrid, visaSponsorshipOnly), plus Germany's federal Arbeitsagentur Jobsuche board. 4 read-only tools: search_remote_jobs, search_german_jobs, get_german_job_details, and search_all_jobs. 1 tool call = 1 call, default 15 jobs (max 30 per call), compact output by default (include_description=false). Plans: Free (50 calls/mo, no card), Individual ($5/mo, 500 calls), Power ($9/mo, 2,000 calls), cancel anytime, no annual lock-in.",
+  "tool_count": 4
+}
